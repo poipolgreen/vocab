@@ -201,7 +201,7 @@
       background: #e2e8f0; color: #0f172a; font-size: 17px; font-weight: 800; cursor: pointer;
     }
     .kb-key:active { background: #cbd5e1; }
-    .kb-key.wide { max-width: 68px; font-size: 13px; background: #cbd5e1; }
+    .kb-key.wide { max-width: 58px; font-size: 15px; background: #cbd5e1; }
 
     .feedback-banner {
       padding: 12px; border-radius: 12px; font-size: 15px; font-weight: 800;
@@ -416,7 +416,7 @@
             </select>
           </label>
         </div>
-        <div style="font-size:11px; color:var(--muted); margin-top:4px;">題庫可放 30～50 個單字，每次闖關會從裡面隨機抽題！</div>
+        <div style="font-size:11px; color:var(--muted); margin-top:4px;">題庫可放 30～60 個單字，每次闖關會從裡面隨機抽題！</div>
       </div>
 
       <label style="font-size:13px; font-weight:800; color:var(--primary-dark);">👦 哥哥的單字庫（MJ9 級數）</label>
@@ -525,28 +525,46 @@
 <script>
   const DEFAULT_DATA = {
     brother: [
-      { en: "yesterday", zh: "昨天" }, { en: "weekend", zh: "週末" }, { en: "mountain", zh: "山" },
-      { en: "beach", zh: "海灘" }, { en: "island", zh: "島嶼" }, { en: "museum", zh: "博物館" },
-      { en: "theater", zh: "戲院" }, { en: "convenience", zh: "便利" }, { en: "delicious", zh: "美味的" },
-      { en: "expensive", zh: "昂貴的" }, { en: "dangerous", zh: "危險的" }, { en: "different", zh: "不同的" },
-      { en: "favorite", zh: "最喜歡的" }, { en: "headache", zh: "頭痛" }, { en: "stomachache", zh: "胃痛" },
-      { en: "toothache", zh: "牙痛" }, { en: "fever", zh: "發燒" }, { en: "medicine", zh: "藥" },
-      { en: "hospital", zh: "醫院" }, { en: "accident", zh: "意外" }, { en: "camera", zh: "相機" },
-      { en: "backpack", zh: "背包" }, { en: "sunglasses", zh: "太陽眼鏡" }, { en: "swimsuit", zh: "泳衣" },
-      { en: "climb", zh: "爬山" }, { en: "camp", zh: "露營" }, { en: "visit", zh: "拜訪" },
-      { en: "travel", zh: "旅行" }, { en: "decide", zh: "決定" }, { en: "remember", zh: "記得" }
+      { en: "care", zh: "在乎" }, { en: "just", zh: "只是" }, { en: "forgive", zh: "原諒" },
+      { en: "catch", zh: "抓住；接住" }, { en: "turn-back", zh: "使…變回" }, { en: "rich", zh: "富有" },
+      { en: "poor", zh: "貧窮" }, { en: "rude", zh: "粗魯、無禮" }, { en: "polite", zh: "有禮貌的" },
+      { en: "handsome", zh: "英俊" }, { en: "ugly", zh: "醜的" }, { en: "beautiful", zh: "漂亮" },
+      { en: "scared", zh: "感到害怕的" }, { en: "brave", zh: "勇敢的" }, { en: "funny", zh: "好笑的" },
+      { en: "look-at", zh: "看" }, { en: "wall", zh: "牆" }, { en: "each-other", zh: "彼此；互相" },
+      { en: "contest", zh: "比賽" }, { en: "guess", zh: "猜測" }, { en: "soft", zh: "柔軟的" },
+      { en: "hard", zh: "硬" }, { en: "sour", zh: "酸的" }, { en: "sweet", zh: "甜的" },
+      { en: "bitter", zh: "苦的" }, { en: "hot", zh: "辣的" }, { en: "expensive", zh: "昂貴的" },
+      { en: "cheap", zh: "便宜的" }, { en: "fruit", zh: "水果" }, { en: "most", zh: "大部分" },
+      { en: "come", zh: "來" }, { en: "into", zh: "到…裡" }, { en: "believe", zh: "相信" },
+      { en: "arrow", zh: "箭頭" }, { en: "lemonade", zh: "檸檬水" }, { en: "bridge", zh: "橋" },
+      { en: "gate", zh: "大門" }, { en: "golden", zh: "金黃色的" }, { en: "silver", zh: "銀色" },
+      { en: "round", zh: "圓形的" }, { en: "square", zh: "正方形的" }, { en: "light-purple", zh: "淺紫色" },
+      { en: "dark-purple", zh: "深紫色" }, { en: "dot", zh: "點" }, { en: "line", zh: "線" },
+      { en: "narrow", zh: "狹窄" }, { en: "wide", zh: "寬闊的" }, { en: "the-others", zh: "剩下所有東西(人)" },
+      { en: "the-other", zh: "另一個(人)" }, { en: "dream", zh: "夢" }, { en: "survey", zh: "調查" },
+      { en: "fortune", zh: "命運；財富" }
     ],
     sister: [
-      { en: "bedroom", zh: "臥室" }, { en: "bathroom", zh: "浴室" }, { en: "kitchen", zh: "廚房" },
-      { en: "living", zh: "客廳" }, { en: "window", zh: "窗戶" }, { en: "door", zh: "門" },
-      { en: "table", zh: "桌子" }, { en: "chair", zh: "椅子" }, { en: "clock", zh: "時鐘" },
-      { en: "lamp", zh: "檯燈" }, { en: "pillow", zh: "枕頭" }, { en: "blanket", zh: "棉被" },
-      { en: "clothes", zh: "衣服" }, { en: "jacket", zh: "夾克" }, { en: "shorts", zh: "短褲" },
-      { en: "shoes", zh: "鞋子" }, { en: "socks", zh: "襪子" }, { en: "glasses", zh: "眼鏡" },
-      { en: "bread", zh: "麵包" }, { en: "sandwich", zh: "三明治" }, { en: "noodles", zh: "麵條" },
-      { en: "chicken", zh: "雞肉" }, { en: "cookie", zh: "餅乾" }, { en: "chocolate", zh: "巧克力" },
-      { en: "sunny", zh: "晴朗的" }, { en: "cloudy", zh: "多雲的" }, { en: "rainy", zh: "下雨的" },
-      { en: "windy", zh: "有風的" }, { en: "snowy", zh: "下雪的" }, { en: "outside", zh: "外面" }
+      { en: "market", zh: "市場" }, { en: "office", zh: "辦公室" }, { en: "library", zh: "圖書館" },
+      { en: "supermarket", zh: "超級市場" }, { en: "strawberry", zh: "草莓" }, { en: "pear", zh: "(西)洋梨" },
+      { en: "peach", zh: "水蜜桃；桃子" }, { en: "tomato", zh: "番茄" }, { en: "twenty-one", zh: "二十一" },
+      { en: "twenty-two", zh: "二十二" }, { en: "twenty-three", zh: "二十三" }, { en: "twenty-four", zh: "二十四" },
+      { en: "twenty-five", zh: "二十五" }, { en: "twenty-six", zh: "二十六" }, { en: "twenty-seven", zh: "二十七" },
+      { en: "twenty-eight", zh: "二十八" }, { en: "twenty-nine", zh: "二十九" }, { en: "thirty", zh: "三十" },
+      { en: "magician", zh: "魔術師" }, { en: "teacher", zh: "老師" }, { en: "student", zh: "學生" },
+      { en: "zongzi", zh: "粽子" }, { en: "sachet", zh: "香包" }, { en: "Chinese-herb", zh: "中國藥草" },
+      { en: "dragon-boat", zh: "龍舟" }, { en: "bedroom", zh: "臥室" }, { en: "bathroom", zh: "浴室" },
+      { en: "kitchen", zh: "廚房" }, { en: "dining-room", zh: "飯廳" }, { en: "living-room", zh: "客廳" },
+      { en: "next-to", zh: "在…旁邊" }, { en: "behind", zh: "在…後面" }, { en: "in-front-of", zh: "在…前面" },
+      { en: "sunny", zh: "晴朗的" }, { en: "cloudy", zh: "多雲的" }, { en: "windy", zh: "颳風的" },
+      { en: "rainy", zh: "下雨的" }, { en: "snowy", zh: "下雪的" }, { en: "lion", zh: "獅子" },
+      { en: "tiger", zh: "老虎" }, { en: "bear", zh: "熊" }, { en: "monkey", zh: "猴子" },
+      { en: "long", zh: "長的" }, { en: "short", zh: "短的" }, { en: "hair", zh: "頭髮" },
+      { en: "arm", zh: "手臂" }, { en: "hand", zh: "手" }, { en: "leg", zh: "腿" },
+      { en: "foot", zh: "腳(單數)" }, { en: "feet", zh: "腳(複數)" }, { en: "see", zh: "看到" },
+      { en: "hear", zh: "聽到" }, { en: "smell", zh: "聞到" }, { en: "bored", zh: "無聊的" },
+      { en: "excited", zh: "興奮的" }, { en: "poor", zh: "貧窮的" }, { en: "rich", zh: "富有的" },
+      { en: "watch-TV", zh: "看電視" }, { en: "take-a-bath", zh: "洗澡" }
     ]
   };
 
@@ -579,8 +597,13 @@
     return `${d.getFullYear()}-${d.getMonth() + 1}-${d.getDate()}`;
   }
 
+  // Normalize string for forgiving comparison (ignores hyphens and spaces)
+  function normalizeAns(str) {
+    return (str || "").toLowerCase().replace(/[\-\s]/g, "");
+  }
+
   function loadState() {
-    const saved = localStorage.getItem("vocab_adventure_v4");
+    const saved = localStorage.getItem("vocab_adventure_v5");
     if (saved) {
       try {
         const parsed = JSON.parse(saved);
@@ -621,7 +644,7 @@
   }
 
   function saveState() {
-    localStorage.setItem("vocab_adventure_v4", JSON.stringify(state));
+    localStorage.setItem("vocab_adventure_v5", JSON.stringify(state));
   }
 
   function formatTime(sec) {
@@ -752,11 +775,8 @@
 
     const doneCount = p.stagesDone.filter(Boolean).length;
     const newRoundBtn = document.getElementById("newRoundBtn");
-    if (doneCount > 0) {
-      newRoundBtn.classList.remove("hidden");
-    } else {
-      newRoundBtn.classList.add("hidden");
-    }
+    if (doneCount > 0) newRoundBtn.classList.remove("hidden");
+    else newRoundBtn.classList.add("hidden");
 
     document.getElementById("progressLabel").textContent = `${isBro ? "哥哥" : "妹妹"}的三關制霸進度（通關可領獎狀 🏆）`;
     document.getElementById("progressCount").textContent = `${doneCount} / 3 關`;
@@ -785,7 +805,7 @@
     listContainer.innerHTML = p.words.map(w => `
       <div class="word-item">
         <div>
-          <strong style="font-size:17px;">${w.en}</strong>
+          <strong style="font-size:17px;">${w.en.replace(/-/g, " ")}</strong>
           <span style="color:var(--muted); margin-left:8px;">${w.zh}</span>
         </div>
         <button class="btn btn-soft" style="padding:6px 10px;" onclick="speakWord('${w.en.replace(/'/g, "\\'")}', 0.9)">🔊</button>
@@ -800,7 +820,7 @@
   function speakWord(text, rate = 1.0) {
     if (!("speechSynthesis" in window)) return;
     window.speechSynthesis.cancel();
-    const u = new SpeechSynthesisUtterance(text);
+    const u = new SpeechSynthesisUtterance(text.replace(/-/g, " "));
     u.lang = "en-US";
     u.rate = rate;
     window.speechSynthesis.speak(u);
@@ -916,7 +936,7 @@
     const choices = shuffle([q.en, ...shuffle(others).slice(0, 3)]);
     const box = document.getElementById("stage1Options");
     box.innerHTML = choices.map(c => `
-      <button class="opt-btn" onclick="checkStage1(this, '${c.replace(/'/g, "\\'")}')">${c}</button>
+      <button class="opt-btn" onclick="checkStage1(this, '${c.replace(/'/g, "\\'")}')">${c.replace(/-/g, " ")}</button>
     `).join("");
   }
 
@@ -924,7 +944,7 @@
     if (currentGame.answered) return;
     currentGame.answered = true;
     const q = currentGame.queue[currentGame.index];
-    const isRight = chosen.toLowerCase() === q.en.toLowerCase();
+    const isRight = normalizeAns(chosen) === normalizeAns(q.en);
     btn.classList.add(isRight ? "correct" : "wrong");
     handleAnswerResult(isRight, q);
   }
@@ -986,7 +1006,7 @@
     currentGame.answered = true;
     const q = currentGame.queue[currentGame.index];
     const built = currentGame.stage2Selected.map(x => x.ch).join("");
-    const isRight = built.toLowerCase() === q.en.toLowerCase();
+    const isRight = normalizeAns(built) === normalizeAns(q.en);
     handleAnswerResult(isRight, q);
   }
 
@@ -994,11 +1014,16 @@
     document.getElementById("stage3Area").classList.remove("hidden");
     const isBro = state.activeProfile === "brother";
     const hintEl = document.getElementById("stage3Hint");
+    const pureLen = normalizeAns(q.en).length;
     if (!isBro) {
-      const blanks = "_ ".repeat(Math.max(0, q.en.length - 1)).trim();
-      hintEl.textContent = `妹妹提示：共 ${q.en.length} 個字母（ ${q.en[0]} ${blanks} ）`;
+      const pattern = q.en.split("").map((ch, idx) => {
+        if (idx === 0) return ch;
+        if (ch === "-") return "-";
+        return "_";
+      }).join(" ");
+      hintEl.textContent = `妹妹提示：共 ${pureLen} 個字母（ ${pattern} ）`;
     } else {
-      hintEl.textContent = `哥哥挑戰：共 ${q.en.length} 個字母，直接盲打拼出！`;
+      hintEl.textContent = `哥哥挑戰：共 ${pureLen} 個字母（可用 - 或直接連打）`;
     }
     currentGame.stage3Typed = "";
     updateTypingDisplay();
@@ -1009,6 +1034,7 @@
     const kb = document.getElementById("virtualKeyboard");
     kb.innerHTML = rows.map((row, idx) => `
       <div class="kb-row">
+        ${idx === 2 ? `<button class="kb-key wide" onclick="typeKey('-')">-</button>` : ""}
         ${row.split("").map(ch => `<button class="kb-key" onclick="typeKey('${ch}')">${ch}</button>`).join("")}
         ${idx === 2 ? `<button class="kb-key wide" onclick="backspaceKey()">⌫</button>` : ""}
       </div>
@@ -1039,7 +1065,7 @@
     if (currentGame.answered) return;
     currentGame.answered = true;
     const q = currentGame.queue[currentGame.index];
-    const isRight = currentGame.stage3Typed.trim().toLowerCase() === q.en.toLowerCase();
+    const isRight = normalizeAns(currentGame.stage3Typed) === normalizeAns(q.en);
     handleAnswerResult(isRight, q);
   }
 
